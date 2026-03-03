@@ -2,8 +2,6 @@
 
 Track job applications with one click. Never apply to the same company twice.
 
-![Applyed Demo](https://via.placeholder.com/800x400?text=Applyed+Demo)
-
 ## Features
 
 - **Chrome Extension** — Floating button appears on job sites (LinkedIn, Indeed, Glassdoor, Workday, Lever, Greenhouse, and more)
